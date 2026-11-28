@@ -84,7 +84,7 @@ export default function SiteFooter() {
             <a href="/sandbar" className="hover:text-white">
               Sandbar Excursions
             </a>
-            <a href="tel:3057354070" className="hover:text-white">
+            <a href="https://www.mycaptain.com/booking/islamoradacoastaladventures" className="hover:text-white">
               Book Now
             </a>
           </div>

@@ -14,8 +14,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/charters-deposit",
-        destination: "/",
+        source: "/booking",
+        destination: "https://www.mycaptain.com/booking/islamoradacoastaladventures",
+        permanent: true,
+      },
+      {
+        source: "/charters-deposit/:path*",
+        destination: "https://www.mycaptain.com/booking/islamoradacoastaladventures",
         permanent: true,
       },
       {

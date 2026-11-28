@@ -88,7 +88,7 @@ export default function Home() {
           </div>
 
           <a
-            href="https://www.mycaptain.com/booking/islamoradacoastaladventures?_gl=1*1793zsn*_gcl_au*NTQ5MTI4NTc4LjE3ODA4NzU3NTQ"
+            href="https://www.mycaptain.com/booking/islamoradacoastaladventures"
             className="rounded-md bg-[#F26B5E] px-6 py-4 text-sm font-black uppercase tracking-wide text-white shadow-md transition hover:bg-[#df5a4f]"
           >
             Book Now
@@ -152,7 +152,7 @@ export default function Home() {
 
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
               <a
-                href="https://www.mycaptain.com/booking/islamoradacoastaladventures?_gl=1*1793zsn*_gcl_au*NTQ5MTI4NTc4LjE3ODA4NzU3NTQ"
+                href="https://www.mycaptain.com/booking/islamoradacoastaladventures"
                 className="rounded-md bg-[#F26B5E] px-7 py-4 text-center text-sm font-black uppercase tracking-wide text-white shadow-lg transition hover:bg-[#df5a4f]"
               >
                 Book Your Adventure →
@@ -371,7 +371,7 @@ export default function Home() {
             </p>
 
             <a
-              href="https://www.mycaptain.com/booking/islamoradacoastaladventures?_gl=1*1793zsn*_gcl_au*NTQ5MTI4NTc4LjE3ODA4NzU3NTQ"
+              href="https://www.mycaptain.com/booking/islamoradacoastaladventures"
               className="mt-7 w-fit rounded-md bg-[#063247] px-6 py-4 text-sm font-black uppercase tracking-wide text-white transition hover:bg-[#075E78]"
             >
               Build Your Custom Adventure →
@@ -455,7 +455,7 @@ export default function Home() {
               <p className="text-4xl font-black">(305) 735-4070</p>
 
               <a
-                href="https://www.mycaptain.com/booking/islamoradacoastaladventures?_gl=1*1793zsn*_gcl_au*NTQ5MTI4NTc4LjE3ODA4NzU3NTQ"
+                href="https://www.mycaptain.com/booking/islamoradacoastaladventures"
                 className="mt-4 inline-block rounded-md bg-[#F26B5E] px-6 py-4 text-sm font-black uppercase tracking-wide text-white transition hover:bg-[#df5a4f]"
               >
                 Book Your Adventure Now →
@@ -552,7 +552,7 @@ export default function Home() {
               <a href="/sandbar" className="hover:text-white">
                 Sandbar Excursions
               </a>
-              <a href="https://www.mycaptain.com/booking/islamoradacoastaladventures?_gl=1*1793zsn*_gcl_au*NTQ5MTI4NTc4LjE3ODA4NzU3NTQ" className="hover:text-white">
+              <a href="https://www.mycaptain.com/booking/islamoradacoastaladventures" className="hover:text-white">
                 Book Now
               </a>
             </div>
@@ -562,7 +562,7 @@ export default function Home() {
             <h3 className="font-black uppercase tracking-wide">Contact</h3>
 
             <div className="mt-5 space-y-3 text-sm leading-6 text-white/75">
-              <a href="https://www.mycaptain.com/booking/islamoradacoastaladventures?_gl=1*1793zsn*_gcl_au*NTQ5MTI4NTc4LjE3ODA4NzU3NTQ" className="block hover:text-white">
+              <a href="tel:3057354070" className="block hover:text-white">
                 ☎ (305) 735-4070
               </a>
 
