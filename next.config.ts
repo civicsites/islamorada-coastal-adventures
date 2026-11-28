@@ -4,6 +4,26 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/fishing-faq",
+        destination: "/fishing",
+        permanent: true,
+      },
+      {
+        source: "/snorkeling-faq",
+        destination: "/snorkeling",
+        permanent: true,
+      },
+      {
+        source: "/general-faq",
+        destination: "/custom-adventure",
+        permanent: true,
+      },
+      {
+        source: "/build-your-own-adventure",
+        destination: "/custom-adventure",
+        permanent: true,
+      },
+      {
         source: "/sandbar-excursions",
         destination: "/sandbar",
         permanent: true,
