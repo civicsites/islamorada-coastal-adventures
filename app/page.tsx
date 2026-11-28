@@ -1,3 +1,11 @@
+import { pageMetadata } from "./lib/seo";
+
+export const metadata = pageMetadata(
+  "Islamorada Private Boat Charters | Islamorada Coastal Adventures",
+  "Private Islamorada boat charters for fishing, snorkeling, sandbar trips, eco tours, and custom adventures throughout the Florida Keys.",
+  "/"
+);
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-[#102A3A]">

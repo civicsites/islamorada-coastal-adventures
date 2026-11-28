@@ -1,12 +1,15 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import ServiceCTA from "../components/ServiceCTA";
 
-export const metadata = {
-  title: "Private Islamorada Boat Charters | Islamorada Coastal Adventures",
-  description:
-    "Create a private Islamorada boat charter with fishing, snorkeling, sandbar time, eco touring, sightseeing, and a custom Florida Keys experience.",
-};
+export const metadata = pageMetadata(
+  "Private Islamorada Boat Charters | Islamorada Coastal Adventures",
+  "Create a private Islamorada boat charter with fishing, snorkeling, sandbar time, eco touring, sightseeing, and a custom Florida Keys experience.",
+  "/custom-adventure",
+  "/custom-adventure-page.jpg",
+  "Custom boat adventures in Islamorada"
+);
 export default function CustomAdventurePage() {
   return (
     <>

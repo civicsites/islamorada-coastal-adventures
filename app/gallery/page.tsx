@@ -1,14 +1,17 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import ServiceCTA from "../components/ServiceCTA";
 import PhotoGallery from "./PhotoGallery";
 import { getGalleryPhotos } from "./photos";
 
-export const metadata = {
-  title: "Photo Gallery | Islamorada Coastal Adventures",
-  description: "Explore photos of fishing, snorkeling, sandbar trips, and eco tours with Islamorada Coastal Adventures in the Florida Keys.",
-  alternates: { canonical: "/gallery" },
-};
+export const metadata = pageMetadata(
+  "Photo Gallery | Islamorada Coastal Adventures",
+  "Explore photos of fishing, snorkeling, sandbar trips, and eco tours with Islamorada Coastal Adventures in the Florida Keys.",
+  "/gallery",
+  "/sandbar-family.jpg",
+  "Family enjoying an Islamorada sandbar"
+);
 
 export default async function GalleryPage() {
   const photos = await getGalleryPhotos();

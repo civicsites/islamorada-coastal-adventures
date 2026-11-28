@@ -1,12 +1,15 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import ServiceCTA from "../components/ServiceCTA";
 
-export const metadata = {
-    title: "About Captain Matt | Islamorada Coastal Adventures",
-    description:
-        "Learn about Captain Matt Foreman, retired Navy SEAL, experienced Islamorada charter captain, and owner of Islamorada Coastal Adventures in the Florida Keys.",
-};
+export const metadata = pageMetadata(
+  "About Captain Matt | Islamorada Coastal Adventures",
+  "Learn about Captain Matt Foreman, retired Navy SEAL, experienced Islamorada charter captain, and owner of Islamorada Coastal Adventures in the Florida Keys.",
+  "/about",
+  "/Capt-Matt.jpg",
+  "Captain Matt Foreman"
+);
 
 export default function AboutPage() {
     return (

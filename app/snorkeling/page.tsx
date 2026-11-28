@@ -1,12 +1,15 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import ServiceCTA from "../components/ServiceCTA";
 
-export const metadata = {
-  title: "Islamorada Snorkeling Tours | Islamorada Coastal Adventures",
-  description:
-    "Private Islamorada snorkeling tours in the Florida Keys with clear water, reef scenery, tropical fish, and a relaxed private boat experience.",
-};
+export const metadata = pageMetadata(
+  "Islamorada Snorkeling Tours | Islamorada Coastal Adventures",
+  "Private Islamorada snorkeling tours in the Florida Keys with clear water, reef scenery, tropical fish, and a relaxed private boat experience.",
+  "/snorkeling",
+  "/snorkeling-page.jpg",
+  "Snorkeling adventures in the Florida Keys"
+);
 
 export default function SnorkelingPage() {
   return (

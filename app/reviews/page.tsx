@@ -1,11 +1,14 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import TrustindexWidget from "../components/TrustindexWidget";
-export const metadata = {
-    title: "Islamorada Charter Reviews | Islamorada Coastal Adventures",
-    description:
-        "Read real guest reviews of Islamorada Coastal Adventures and our private fishing, snorkeling, sandbar, eco tour, and Florida Keys boat charters.",
-};
+export const metadata = pageMetadata(
+  "Islamorada Charter Reviews | Islamorada Coastal Adventures",
+  "Read real guest reviews of Islamorada Coastal Adventures and our private fishing, snorkeling, sandbar, eco tour, and Florida Keys boat charters.",
+  "/reviews",
+  "/hero-boat.webp",
+  "Islamorada Coastal Adventures charter boat"
+);
 
 export default function ReviewsPage() {
     return (

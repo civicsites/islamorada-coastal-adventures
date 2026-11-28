@@ -1,12 +1,15 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import ServiceCTA from "../components/ServiceCTA";
 
-export const metadata = {
-  title: "Islamorada Eco Tours | Islamorada Coastal Adventures",
-  description:
-    "Private Islamorada eco tours in the Florida Keys with wildlife viewing, mangroves, clear water, coastal scenery, and a relaxed private boat experience.",
-};
+export const metadata = pageMetadata(
+  "Islamorada Eco Tours | Islamorada Coastal Adventures",
+  "Private Islamorada eco tours in the Florida Keys with wildlife viewing, mangroves, clear water, coastal scenery, and a relaxed private boat experience.",
+  "/eco-tours",
+  "/eco-tours-page.jpg",
+  "Florida Keys eco tour"
+);
 export default function EcoToursPage() {
   return (
     <>

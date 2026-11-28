@@ -1,12 +1,15 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import ServiceCTA from "../components/ServiceCTA";
 
-export const metadata = {
-  title: "Islamorada Fishing Charters | Islamorada Coastal Adventures",
-  description:
-    "Private Islamorada fishing charters for backcountry and flats fishing in the Florida Keys. Book your adventure with Islamorada Coastal Adventures.",
-};
+export const metadata = pageMetadata(
+  "Islamorada Fishing Charters | Islamorada Coastal Adventures",
+  "Private Islamorada fishing charters for backcountry and flats fishing in the Florida Keys. Book your adventure with Islamorada Coastal Adventures.",
+  "/fishing",
+  "/fishing-page.jpg",
+  "Private fishing charter in Islamorada"
+);
 
 export default function FishingPage() {
   return (

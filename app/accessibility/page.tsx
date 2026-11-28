@@ -1,11 +1,14 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 
-export const metadata = {
-  title: "Accessibility Statement | Islamorada Coastal Adventures",
-  description:
-    "Read the accessibility statement for Islamorada Coastal Adventures and learn about our commitment to an inclusive, user-friendly website experience.",
-};
+export const metadata = pageMetadata(
+  "Accessibility Statement | Islamorada Coastal Adventures",
+  "Read the accessibility statement for Islamorada Coastal Adventures and learn about our commitment to an inclusive, user-friendly website experience.",
+  "/accessibility",
+  "/hero-boat.webp",
+  "Islamorada Coastal Adventures charter boat"
+);
 
 export default function AccessibilityPage() {
   return (

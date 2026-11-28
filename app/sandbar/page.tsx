@@ -1,12 +1,15 @@
+import { pageMetadata } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import ServiceCTA from "../components/ServiceCTA";
 
-export const metadata = {
-  title: "Islamorada Sandbar Charters | Islamorada Coastal Adventures",
-  description:
-    "Private Islamorada sandbar charters for families, couples, and groups. Relax, swim, and enjoy the shallow clear waters of the Florida Keys.",
-};
+export const metadata = pageMetadata(
+  "Islamorada Sandbar Charters | Islamorada Coastal Adventures",
+  "Private Islamorada sandbar charters for families, couples, and groups. Relax, swim, and enjoy the shallow clear waters of the Florida Keys.",
+  "/sandbar",
+  "/sandbar-page.jpg",
+  "Sandbar adventures in Islamorada"
+);
 export default function SandbarPage() {
   return (
     <>

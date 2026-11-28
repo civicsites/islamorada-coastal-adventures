@@ -72,7 +72,7 @@ export default function PhotoGallery({ photos }: { photos: GalleryPhoto[] }) {
         {visible.slice(0, limit).map((photo, index) => (
           <button type="button" key={photo.src} onClick={() => setSelected(index)} aria-label={`View ${photo.title}`} className="group overflow-hidden rounded-2xl bg-white text-left shadow-sm transition hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#063247]">
             <div className="relative aspect-[4/3] overflow-hidden">
-              <Image src={photo.src} alt={photo.title} fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" className="object-cover transition duration-500 motion-safe:group-hover:scale-105" />
+              <Image src={photo.src} alt={photo.alt ?? photo.title} fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" className="object-cover transition duration-500 motion-safe:group-hover:scale-105" />
               <span className="absolute bottom-4 right-4 rounded-full bg-[#063247]/85 px-3 py-1 text-xs font-bold text-white">View photo ↗</span>
             </div>
             <div className="px-5 py-4"><h2 className="font-bold capitalize">{photo.title}</h2></div>
@@ -84,7 +84,7 @@ export default function PhotoGallery({ photos }: { photos: GalleryPhoto[] }) {
       <dialog ref={dialog} onCancel={close} onClose={() => setSelected(null)} onClick={(event) => { if (event.target === event.currentTarget) close(); }} onKeyDown={(event) => { if (event.key === "ArrowRight") { event.preventDefault(); move(1); } if (event.key === "ArrowLeft") { event.preventDefault(); move(-1); } }} aria-label="Photo viewer" className="fixed inset-0 m-auto max-h-[95dvh] w-[min(1100px,95vw)] max-w-none overflow-auto rounded-2xl bg-[#063247] p-4 text-white shadow-2xl backdrop:bg-black/85 md:p-6">
         {active && <>
           <div className="mb-4 flex items-center justify-between gap-4"><p aria-live="polite" className="text-sm">{selected! + 1} / {visible.length}</p><button type="button" autoFocus onClick={close} className="rounded-full border border-white/50 px-4 py-2 font-bold hover:bg-white/20">Close ✕</button></div>
-          <div className="relative h-[60dvh]"><Image src={active.src} alt={active.title} fill sizes="95vw" className="object-contain" /></div>
+          <div className="relative h-[60dvh]"><Image src={active.src} alt={active.alt ?? active.title} fill sizes="95vw" className="object-contain" /></div>
           <div className="mt-4 flex flex-wrap items-center justify-between gap-4"><button type="button" onClick={() => move(-1)} aria-label="Previous photo" className="rounded-full border border-white/50 px-4 py-2 hover:bg-white/20">← Previous</button><p className="text-center font-bold capitalize">{active.title}</p><button type="button" onClick={() => move(1)} aria-label="Next photo" className="rounded-full border border-white/50 px-4 py-2 hover:bg-white/20">Next →</button></div>
         </>}
       </dialog>

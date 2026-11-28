@@ -1,8 +1,9 @@
 import { readdir } from "node:fs/promises";
 import path from "node:path";
 import photoCategories from "./categories.json";
+import photoDescriptions from "./descriptions.json";
 
-export type GalleryPhoto = { src: string; title: string; category: string };
+export type GalleryPhoto = { src: string; title: string; category: string; alt?: string };
 
 const starterPhotos: GalleryPhoto[] = [
   { src: "/sandbar-family.jpg", title: "Family time at the sandbar", category: "Sandbar" },
@@ -43,6 +44,6 @@ export async function getGalleryPhotos(): Promise<GalleryPhoto[]> {
   return (photos.length ? photos : starterPhotos).map((photo) => {
     const category = (photoCategories as Record<string, string>)[photo.src] ?? "On the Water";
     counts[category] = (counts[category] ?? 0) + 1;
-    return { ...photo, category, title: `${category} ${counts[category]}` };
+    return { ...photo, category, title: `${category} ${counts[category]}`, alt: (photoDescriptions as Record<string, string>)[photo.src] ?? photo.title };
   });
 }
